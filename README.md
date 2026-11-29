@@ -26,9 +26,9 @@
 <!-- DAILY-TIP:START -->
 > 💡 **Today's Web Tip** — نکتهٔ روز
 >
-> Internal linking is the cheapest SEO win.
+> Give every image meaningful alt text.
 >
-> لینک‌سازی داخلی، ارزان‌ترین برندهٔ سئو است.
+> هر تصویر alt متنی معنادار بگیرد.
 <!-- DAILY-TIP:END -->
 
 ---
