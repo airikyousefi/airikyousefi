@@ -26,9 +26,9 @@
 <!-- DAILY-TIP:START -->
 > 💡 **Today's Web Tip** — نکتهٔ روز
 >
-> Give every image meaningful alt text.
+> WordPress: limit post revisions to keep the DB lean.
 >
-> هر تصویر alt متنی معنادار بگیرد.
+> در وردپرس تعداد ریویژن‌ها را محدود کن تا دیتابیس سبک بماند.
 <!-- DAILY-TIP:END -->
 
 ---
