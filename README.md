@@ -26,9 +26,9 @@
 <!-- DAILY-TIP:START -->
 > 💡 **Today's Web Tip** — نکتهٔ روز
 >
-> WordPress: limit post revisions to keep the DB lean.
+> Install one caching plugin only — never two.
 >
-> در وردپرس تعداد ریویژن‌ها را محدود کن تا دیتابیس سبک بماند.
+> فقط یک افزونهٔ کش نصب کن؛ هیچ‌وقت دو تا نه.
 <!-- DAILY-TIP:END -->
 
 ---
