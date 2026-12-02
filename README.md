@@ -26,9 +26,9 @@
 <!-- DAILY-TIP:START -->
 > 💡 **Today's Web Tip** — نکتهٔ روز
 >
-> Install one caching plugin only — never two.
+> Keep WordPress auto-updates enabled.
 >
-> فقط یک افزونهٔ کش نصب کن؛ هیچ‌وقت دو تا نه.
+> به‌روزرسانی خودکار وردپرس را روشن نگه دار.
 <!-- DAILY-TIP:END -->
 
 ---
