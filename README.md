@@ -26,9 +26,9 @@
 <!-- DAILY-TIP:START -->
 > 💡 **Today's Web Tip** — نکتهٔ روز
 >
-> Keep WordPress auto-updates enabled.
+> Protect admin login with attempt limiting.
 >
-> به‌روزرسانی خودکار وردپرس را روشن نگه دار.
+> صفحهٔ ورود ادمین را با محدودیت تلاش محافظت کن.
 <!-- DAILY-TIP:END -->
 
 ---
