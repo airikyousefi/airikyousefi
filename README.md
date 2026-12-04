@@ -26,9 +26,9 @@
 <!-- DAILY-TIP:START -->
 > 💡 **Today's Web Tip** — نکتهٔ روز
 >
-> Protect admin login with attempt limiting.
+> Test changes on staging, never on the live site.
 >
-> صفحهٔ ورود ادمین را با محدودیت تلاش محافظت کن.
+> تغییرات را روی staging تست کن، نه سایت زنده.
 <!-- DAILY-TIP:END -->
 
 ---
