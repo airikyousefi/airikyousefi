@@ -26,9 +26,9 @@
 <!-- DAILY-TIP:START -->
 > 💡 **Today's Web Tip** — نکتهٔ روز
 >
-> Test changes on staging, never on the live site.
+> Write a real About page — it builds trust.
 >
-> تغییرات را روی staging تست کن، نه سایت زنده.
+> صفحهٔ «درباره ما» واقعی بنویس؛ اعتماد می‌سازد.
 <!-- DAILY-TIP:END -->
 
 ---
