@@ -26,9 +26,9 @@
 <!-- DAILY-TIP:START -->
 > 💡 **Today's Web Tip** — نکتهٔ روز
 >
-> Write a real About page — it builds trust.
+> Show testimonials with real names.
 >
-> صفحهٔ «درباره ما» واقعی بنویس؛ اعتماد می‌سازد.
+> نظرات مشتریان را با اسم واقعی نشان بده.
 <!-- DAILY-TIP:END -->
 
 ---
