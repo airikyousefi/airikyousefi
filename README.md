@@ -26,9 +26,9 @@
 <!-- DAILY-TIP:START -->
 > 💡 **Today's Web Tip** — نکتهٔ روز
 >
-> Show testimonials with real names.
+> Map + address on the contact page boosts local SEO.
 >
-> نظرات مشتریان را با اسم واقعی نشان بده.
+> نقشهٔ گوگل و آدرس در صفحهٔ تماس = سئو محلی قوی‌تر.
 <!-- DAILY-TIP:END -->
 
 ---
