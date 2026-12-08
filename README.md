@@ -26,9 +26,9 @@
 <!-- DAILY-TIP:START -->
 > 💡 **Today's Web Tip** — نکتهٔ روز
 >
-> Map + address on the contact page boosts local SEO.
+> Reply to comments fast — it signals engagement.
 >
-> نقشهٔ گوگل و آدرس در صفحهٔ تماس = سئو محلی قوی‌تر.
+> به کامنت‌ها سریع جواب بده؛ سیگنال تعامل است.
 <!-- DAILY-TIP:END -->
 
 ---
