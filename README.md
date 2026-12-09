@@ -26,9 +26,9 @@
 <!-- DAILY-TIP:START -->
 > 💡 **Today's Web Tip** — نکتهٔ روز
 >
-> Reply to comments fast — it signals engagement.
+> Re-check Core Web Vitals monthly, not once.
 >
-> به کامنت‌ها سریع جواب بده؛ سیگنال تعامل است.
+> Core Web Vitals را هر ماه دوباره چک کن، نه فقط یک بار.
 <!-- DAILY-TIP:END -->
 
 ---
