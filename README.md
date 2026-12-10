@@ -26,9 +26,9 @@
 <!-- DAILY-TIP:START -->
 > 💡 **Today's Web Tip** — نکتهٔ روز
 >
-> Re-check Core Web Vitals monthly, not once.
+> Inline critical CSS for a faster first paint.
 >
-> Core Web Vitals را هر ماه دوباره چک کن، نه فقط یک بار.
+> CSS بحرانی را inline کن تا رندر اول سریع شود.
 <!-- DAILY-TIP:END -->
 
 ---
