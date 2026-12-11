@@ -26,9 +26,9 @@
 <!-- DAILY-TIP:START -->
 > 💡 **Today's Web Tip** — نکتهٔ روز
 >
-> Inline critical CSS for a faster first paint.
+> Every third-party script taxes your LCP.
 >
-> CSS بحرانی را inline کن تا رندر اول سریع شود.
+> هر اسکریپت third-party یک مالیات بر سرعت است.
 <!-- DAILY-TIP:END -->
 
 ---
