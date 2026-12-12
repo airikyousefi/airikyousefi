@@ -26,9 +26,9 @@
 <!-- DAILY-TIP:START -->
 > 💡 **Today's Web Tip** — نکتهٔ روز
 >
-> Every third-party script taxes your LCP.
+> Use poster images and defer video loading.
 >
-> هر اسکریپت third-party یک مالیات بر سرعت است.
+> برای ویدیو پوستر بگذار و بعد از لود کامل بارگذاری کن.
 <!-- DAILY-TIP:END -->
 
 ---
