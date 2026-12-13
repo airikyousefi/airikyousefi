@@ -26,9 +26,9 @@
 <!-- DAILY-TIP:START -->
 > 💡 **Today's Web Tip** — نکتهٔ روز
 >
-> Use poster images and defer video loading.
+> Never change URLs casually; 301-redirect if you must.
 >
-> برای ویدیو پوستر بگذار و بعد از لود کامل بارگذاری کن.
+> URL ها را بعد از انتشار عوض نکن؛ اگر مجبوری، 301 بزن.
 <!-- DAILY-TIP:END -->
 
 ---
