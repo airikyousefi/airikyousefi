@@ -26,9 +26,9 @@
 <!-- DAILY-TIP:START -->
 > 💡 **Today's Web Tip** — نکتهٔ روز
 >
-> Never change URLs casually; 301-redirect if you must.
+> Refresh old content — Google loves freshness.
 >
-> URL ها را بعد از انتشار عوض نکن؛ اگر مجبوری، 301 بزن.
+> محتوای قدیمی را به‌روز کن؛ گوگل عاشق تازگی است.
 <!-- DAILY-TIP:END -->
 
 ---
