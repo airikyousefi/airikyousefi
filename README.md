@@ -26,9 +26,9 @@
 <!-- DAILY-TIP:START -->
 > 💡 **Today's Web Tip** — نکتهٔ روز
 >
-> C# records give you cleaner, safer models.
+> Fix EF N+1 queries with Include.
 >
-> Recordهای C# کد تمیزتر و ایمن‌تر می‌نویسند.
+> کوئری N+1 در EF را با Include حل کن.
 <!-- DAILY-TIP:END -->
 
 ---
