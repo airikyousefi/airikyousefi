@@ -26,9 +26,9 @@
 <!-- DAILY-TIP:START -->
 > 💡 **Today's Web Tip** — نکتهٔ روز
 >
-> Fix EF N+1 queries with Include.
+> Use response caching for public ASP.NET pages.
 >
-> کوئری N+1 در EF را با Include حل کن.
+> برای صفحات عمومی از Response Caching در ASP.NET استفاده کن.
 <!-- DAILY-TIP:END -->
 
 ---
