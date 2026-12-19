@@ -26,9 +26,9 @@
 <!-- DAILY-TIP:START -->
 > 💡 **Today's Web Tip** — نکتهٔ روز
 >
-> Use response caching for public ASP.NET pages.
+> Set up error logging (Serilog) from day one.
 >
-> برای صفحات عمومی از Response Caching در ASP.NET استفاده کن.
+> لاگ خطا (مثل Serilog) را از روز اول راه بینداز.
 <!-- DAILY-TIP:END -->
 
 ---
