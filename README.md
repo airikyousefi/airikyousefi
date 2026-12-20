@@ -26,9 +26,9 @@
 <!-- DAILY-TIP:START -->
 > 💡 **Today's Web Tip** — نکتهٔ روز
 >
-> Set up error logging (Serilog) from day one.
+> Client-side validation is not enough — validate server-side.
 >
-> لاگ خطا (مثل Serilog) را از روز اول راه بینداز.
+> اعتبارسنجی سمت کلاینت کافی نیست؛ سمت سرور هم انجام بده.
 <!-- DAILY-TIP:END -->
 
 ---
