@@ -26,9 +26,9 @@
 <!-- DAILY-TIP:START -->
 > 💡 **Today's Web Tip** — نکتهٔ روز
 >
-> Client-side validation is not enough — validate server-side.
+> Hash passwords with bcrypt/argon2, never MD5.
 >
-> اعتبارسنجی سمت کلاینت کافی نیست؛ سمت سرور هم انجام بده.
+> پسورد را با bcrypt یا argon2 هش کن، هرگز MD5 نه.
 <!-- DAILY-TIP:END -->
 
 ---
