@@ -26,9 +26,9 @@
 <!-- DAILY-TIP:START -->
 > 💡 **Today's Web Tip** — نکتهٔ روز
 >
-> Hash passwords with bcrypt/argon2, never MD5.
+> UI: use an 8px spacing system.
 >
-> پسورد را با bcrypt یا argon2 هش کن، هرگز MD5 نه.
+> در UI از سیستم فاصلهٔ ۸ پیکسلی استفاده کن.
 <!-- DAILY-TIP:END -->
 
 ---
