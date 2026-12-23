@@ -26,9 +26,9 @@
 <!-- DAILY-TIP:START -->
 > 💡 **Today's Web Tip** — نکتهٔ روز
 >
-> UI: use an 8px spacing system.
+> Design mobile-first, then adapt to desktop.
 >
-> در UI از سیستم فاصلهٔ ۸ پیکسلی استفاده کن.
+> اول موبایل را طراحی کن، بعد دسکتاپ را.
 <!-- DAILY-TIP:END -->
 
 ---
