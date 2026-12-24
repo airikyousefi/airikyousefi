@@ -26,9 +26,9 @@
 <!-- DAILY-TIP:START -->
 > 💡 **Today's Web Tip** — نکتهٔ روز
 >
-> Design mobile-first, then adapt to desktop.
+> Every landing page needs one goal only.
 >
-> اول موبایل را طراحی کن، بعد دسکتاپ را.
+> هر لندینگ فقط یک هدف داشته باشد.
 <!-- DAILY-TIP:END -->
 
 ---
