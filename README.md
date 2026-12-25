@@ -26,9 +26,9 @@
 <!-- DAILY-TIP:START -->
 > 💡 **Today's Web Tip** — نکتهٔ روز
 >
-> Every landing page needs one goal only.
+> Data beats opinion — A/B test your choices.
 >
-> هر لندینگ فقط یک هدف داشته باشد.
+> دادهٔ واقعی بر سلیقه می‌چربد؛ A/B تست کن.
 <!-- DAILY-TIP:END -->
 
 ---
