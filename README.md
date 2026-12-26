@@ -26,9 +26,9 @@
 <!-- DAILY-TIP:START -->
 > 💡 **Today's Web Tip** — نکتهٔ روز
 >
-> Data beats opinion — A/B test your choices.
+> Compress images before upload — your LCP will thank you.
 >
-> دادهٔ واقعی بر سلیقه می‌چربد؛ A/B تست کن.
+> قبل از آپلود، تصاویر را فشرده کن؛ LCP ممنونت می‌شود.
 <!-- DAILY-TIP:END -->
 
 ---
