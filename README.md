@@ -26,9 +26,9 @@
 <!-- DAILY-TIP:START -->
 > 💡 **Today's Web Tip** — نکتهٔ روز
 >
-> Compress images before upload — your LCP will thank you.
+> Use font-display: swap so text shows while custom fonts load.
 >
-> قبل از آپلود، تصاویر را فشرده کن؛ LCP ممنونت می‌شود.
+> از font-display: swap استفاده کن تا متن زودتر از فونت دیده شود.
 <!-- DAILY-TIP:END -->
 
 ---
