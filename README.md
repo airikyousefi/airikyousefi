@@ -26,9 +26,9 @@
 <!-- DAILY-TIP:START -->
 > 💡 **Today's Web Tip** — نکتهٔ روز
 >
-> Use font-display: swap so text shows while custom fonts load.
+> Always set width and height on <img> to prevent layout shift.
 >
-> از font-display: swap استفاده کن تا متن زودتر از فونت دیده شود.
+> همیشه برای <img> عرض و ارتفاع مشخص کن تا چیدمان صفحه نپرد.
 <!-- DAILY-TIP:END -->
 
 ---
