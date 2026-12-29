@@ -26,9 +26,9 @@
 <!-- DAILY-TIP:START -->
 > 💡 **Today's Web Tip** — نکتهٔ روز
 >
-> Always set width and height on <img> to prevent layout shift.
+> Preload your hero image — it is usually the LCP element.
 >
-> همیشه برای <img> عرض و ارتفاع مشخص کن تا چیدمان صفحه نپرد.
+> تصویر هیرو را preload کن؛ معمولاً همان عنصر LCP است.
 <!-- DAILY-TIP:END -->
 
 ---
