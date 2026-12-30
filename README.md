@@ -26,9 +26,9 @@
 <!-- DAILY-TIP:START -->
 > 💡 **Today's Web Tip** — نکتهٔ روز
 >
-> Preload your hero image — it is usually the LCP element.
+> Use semantic HTML — good for SEO and accessibility alike.
 >
-> تصویر هیرو را preload کن؛ معمولاً همان عنصر LCP است.
+> از HTML معنایی استفاده کن؛ هم برای سئو، هم برای دسترس‌پذیری.
 <!-- DAILY-TIP:END -->
 
 ---
