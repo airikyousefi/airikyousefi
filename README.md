@@ -26,9 +26,9 @@
 <!-- DAILY-TIP:START -->
 > 💡 **Today's Web Tip** — نکتهٔ روز
 >
-> Use semantic HTML — good for SEO and accessibility alike.
+> Add alt text to every image — Google and screen readers both read it.
 >
-> از HTML معنایی استفاده کن؛ هم برای سئو، هم برای دسترس‌پذیری.
+> به هر تصویر متن alt بده؛ هم گوگل می‌خواند هم اسکرین‌ریدر.
 <!-- DAILY-TIP:END -->
 
 ---
