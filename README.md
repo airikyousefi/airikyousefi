@@ -26,9 +26,9 @@
 <!-- DAILY-TIP:START -->
 > 💡 **Today's Web Tip** — نکتهٔ روز
 >
-> Add alt text to every image — Google and screen readers both read it.
+> One H1 per page; use H2 and H3 for the rest.
 >
-> به هر تصویر متن alt بده؛ هم گوگل می‌خواند هم اسکرین‌ریدر.
+> هر صفحه فقط یک H1 داشته باشد؛ بقیه H2 و H3.
 <!-- DAILY-TIP:END -->
 
 ---
